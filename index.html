@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khalsa RSVP Helper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <h1>Khalsa RSVP Helper</h1>
+      <p class="subtitle">A simple way to RSVP for Khalsa School events</p>
+    </header>
+
+    <section class="event-card" aria-labelledby="event-title">
+      <h2 id="event-title">Khalsa School Spring Showcase</h2>
+      <ul class="event-details">
+        <li><strong>When:</strong> Saturday at 10 AM</li>
+        <li><strong>Where:</strong> Main Hall</li>
+      </ul>
+
+      <form id="rsvp-form" class="rsvp-form" novalidate>
+        <div class="form-group">
+          <label for="parent-name">Parent Name</label>
+          <input
+            type="text"
+            id="parent-name"
+            name="parent-name"
+            placeholder="Enter your full name"
+            autocomplete="name"
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="guest-count">Number of Guests</label>
+          <input
+            type="number"
+            id="guest-count"
+            name="guest-count"
+            min="1"
+            placeholder="How many guests?"
+          >
+        </div>
+
+        <div class="button-row">
+          <button type="submit" id="rsvp-button" class="btn btn-primary">RSVP</button>
+          <button type="button" id="reset-button" class="btn btn-secondary">Reset</button>
+        </div>
+      </form>
+
+      <p id="status-message" class="status-message" role="status" aria-live="polite"></p>
+
+      <p class="privacy-note">Prototype only. No real data is saved.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
